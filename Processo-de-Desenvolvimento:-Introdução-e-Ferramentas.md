@@ -17,7 +17,7 @@ Um issue tracker funciona como um fórum interno de cada projeto. Nele, podem se
 
 **O que são Issues?**
 
-Uma issue é uma "postagem" contida no issue tracker. Possui um autor, título, número, descrição (com suporte a imagens, trechos de código, referências a outras issues em forma de link, linguagem de marcação, etc...) e pode ser atribuída a um dos desenvolvedores daquele repositório (como uma forma de dizer: "ei, você cuida disso aqui!"). Issues podem ser usadas como uma forma de delegação de tarefas, informar bugs ou até mesmo como documentação (na 4Soft inclusive usamos issues pra tudo isso!). 
+Uma issue é uma "postagem" contida no issue tracker. Possui um autor, título, número, descrição (com suporte a imagens, trechos de código, referências a outras issues em forma de link, linguagem de marcação, etc...) e pode ser atribuída a um dos desenvolvedores daquele repositório (como uma forma de dizer: "ei, você cuida disso aqui!"). Issues podem ser usadas como uma forma de delegação de tarefas, informar bugs ou até mesmo como documentação (na 4Soft, inclusive, usamos issues pra tudo isso!). 
 Labels são utilizadas como um indicativo visual do que se trata a issue. Podem ser usadas labels para categorizar issues como bugs, funcionalidades do sistema, documentação ou até mesmo dúvidas enfrentadas pelos desenvolvedores.
 Uma coisa que diferencia uma issue de uma simples postagem em algum fórum é o fato de que elas podem ser referenciadas em commits feitos ao repositório. Essas referências servem para você dizer que há algo naquele commit que influencia a issue em questão. Segue um exemplo de referência de uma issue em um commit:
 
