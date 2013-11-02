@@ -1,6 +1,6 @@
 # Introdução
 
-Na 4Soft, possuímos um ambiente de trabalho altamente descentralizados devido aos poucos horários para reuniões entre seus membros. Tendo isso em mente, foi elaborado um processo próprio para o desenvolvimento de nossas aplicações e que tenta de melhor maneira se acomodar a nossa situação.
+Na 4Soft, possuímos um ambiente de trabalho altamente descentralizado devido aos poucos horários para reuniões entre seus membros. Tendo isso em mente, foi elaborado um processo próprio para o desenvolvimento de nossas aplicações e que tenta de melhor maneira se acomodar a nossa situação.
 
 # Como funciona?
 
