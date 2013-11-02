@@ -54,7 +54,7 @@ Apesar de altamente intuitivo, o issue tracker do GitHub ainda é passível de m
 ###[Waffle.io](https://waffle.io/)
 Visando uma melhor organização visual das issues presentes nos nossos projetos, usamos a ferramenta waffle.io! A explicação de como implantar o mesmo eu um repositório encontra-se na sua página inicial.
 
-**O que ele tem demais?**
+**O que ele tem de mais?**
 
 Colunas! Na época em que este guia foi escrito, o issue tracker apenas listava todas as issues do repositório, sendo possível uma filtragem apenas por milestones e labels. O Waffle permite que as issues de determinado repositório sejam expostas na forma de colunas que na maioria dos casos (como na 4Soft) são usadas para uma visualização rápida de que issues ainda estão no backlog (devem ser feitas, mas ainda não foram bem planejadas ou dependem de tarefas não concluídas), ready (prontas, ou seja, já se tem tudo necessário para que sejam implementadas e já foram bem planejadas), in-progress (alguém está trabalhando para resolve-la) ou done (feitas e fechadas).
 Além disso, colunas podem ser criadas baseadas em labels, fazendo com que seu uso se torne bem flexível.
