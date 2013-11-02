@@ -47,16 +47,16 @@ Por fim, issues podem ser vinculadas a milestones para organização de prazos!
 
 Um milestone, como a tradução sugere, são "marcos" do projeto: eventos com uma data, título e descrição que podem funcionar, por exemplo, para definir prazos de entrega de funcionalidades. Issues podem ser vinculadas a milestones de forma a indicar que as mesmas devem ser fechadas até o prazo estabelecido. 
 Milestones possuem um indicativo visual do progresso das issues nele contidas.
-Um exemplo de uso de milestone na própria 4Soft é a definição de entrega de versões do projeto para avaliação do cliente. Vinculam-se as issues referentes as funcionalidades esperadas pelo cliente naquela data e temos noção do que deve ser feito até lá!
+Um exemplo de uso de milestone na própria 4Soft é a definição de entrega de versões do projeto para avaliação do cliente. Vinculam-se as issues referentes as funcionalidades esperadas pelo cliente naquela data e temos noção do que deve ser feito até lá.
 
-Apesar de altamente intuitivo, o issue tracker do GitHub ainda é passível de melhorias. Uma boa parte dessas vem da ferramenta descrita a seguir: Waffle.io!
+Apesar de altamente intuitivo, o issue tracker do GitHub ainda é passível de melhorias. Uma boa parte dessas vem da ferramenta descrita a seguir: Waffle.io.
 
 ###[Waffle.io](https://waffle.io/)
 Visando uma melhor organização visual das issues presentes nos nossos projetos, usamos a ferramenta waffle.io! A explicação de como implantar o mesmo eu um repositório encontra-se na sua página inicial.
 
 **O que ele tem demais?**
 
-Colunas! Na época em que este guia foi escrito, o issue tracker apenas listava todas as issues do repositório, sendo possível uma filtragem apenas por milestones e labels. O Waffle permite que as issues de determinado repositório sejam expostas na forma de colunas que na maioria dos casos (como na 4Soft) são usadas para uma visualização rápida de que issues ainda estão no backlog (devem ser feitas, mas ainda não foram bem planejadas ou dependem de tarefas não concluídas), ready (prontas, ou seja, já se tem tudo necessário para que sejam implementadas e já foram bem planejadas), in-progress (alguém está trabalhando para resolve-la) ou done (feitas e fechadas)!
+Colunas! Na época em que este guia foi escrito, o issue tracker apenas listava todas as issues do repositório, sendo possível uma filtragem apenas por milestones e labels. O Waffle permite que as issues de determinado repositório sejam expostas na forma de colunas que na maioria dos casos (como na 4Soft) são usadas para uma visualização rápida de que issues ainda estão no backlog (devem ser feitas, mas ainda não foram bem planejadas ou dependem de tarefas não concluídas), ready (prontas, ou seja, já se tem tudo necessário para que sejam implementadas e já foram bem planejadas), in-progress (alguém está trabalhando para resolve-la) ou done (feitas e fechadas).
 Além disso, colunas podem ser criadas baseadas em labels, fazendo com que seu uso se torne bem flexível.
 
 **E como fica o GitHub nessa história?**
@@ -65,7 +65,7 @@ Na dele! Tudo feito via Waffle se reflete no issue tracker do GitHub e vice e ve
 
 **Mas então dá pra usar o Waffle sozinho e deixar o GitHub de lado?**
 
-Não no momento! Ele não suporta a visualização de comentários presentes nas issues! Esses comentários são em certos importantes para se definir os rumos de alguma feature ou sugestões de como resolver algum bug. Além disso, ele não possui nenhum indicativo referente aos milestones cadastrados!
+Não no momento! Ele não suporta a visualização de comentários presentes nas issues! Esses comentários são em certos importantes para se definir os rumos de alguma feature ou sugestões de como resolver algum bug. Além disso, ele não possui nenhum indicativo referente aos milestones cadastrados.
 
 # Considerações finais
 
