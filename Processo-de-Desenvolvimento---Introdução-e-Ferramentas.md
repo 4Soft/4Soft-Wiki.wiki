@@ -12,9 +12,11 @@ Segue uma lista de ferramentas de auxílio ao nosos processo de desenvolvimento 
 Além de funcionar como nosso repositório de código devido a alta confiabilidade e precisão, usamos uma funcionalidade pouco conhecida de seus usuários-médios: Issue Tracker.
 
 **O que é um Issue Tracker?**
+
 Um issue tracker funciona como um fórum interno de cada projeto. Nele, podem ser feitas postagens que atendem diversas necessidades específicas, além de ser bastante flexível a diferentes usos. Possui suporte a labels (e filtragens pelas mesmas), usadas para categorizar issues.
 
 **O que são Issues?**
+
 Uma issue é uma "postagem" contida no issue tracker. Possui um autor, título, número descrição (com suporte a imagens, trechos de código, referências a outras issues em forma de link, linguagem de marcação, etc...) e pode ser atribuída a um dos desenvolvedores daquele repositório (como uma forma de dizer: "ei, você cuida disso aqui!"). Issues podem ser usadas como uma forma de delegação de tarefas, informar bugs ou até mesmo como documentação (na 4Soft inclusive usamos issues pra tudo isso!). 
 Labels são utilizadas como um indicativo visual do que se trata a issue. Podem ser usadas labels para categorizar issues como bugs, funcionalidades do sistema, documentação ou até mesmo dúvidas enfrentadas pelos desenvolvedores.
 Uma coisa que diferencia uma issue de uma simples postagem em algum fórum é o fato de que elas podem ser referenciadas em commits feitos ao repositório. Essas referências servem para você dizer que há algo naquele commit que influencia a issue em questão. Segue um exemplo de referência de uma issue em um commit:
@@ -41,6 +43,7 @@ ao lado de números de issue fecham as mesmas quando pushadas para o repositóri
 Por fim, issues podem ser vinculadas a milestones para organização de prazos!
 
 **O que são Milestones?**
+
 Um milestone, como a tradução sugere, são "marcos" do projeto: eventos com uma data, título e descrição que podem funcionar, por exemplo, para definir prazos de entrega de funcionalidades. Issues podem ser vinculadas a milestones de forma a indicar que as mesmas devem ser fechadas até o prazo estabelecido. 
 Milestones possuem um indicativo visual do progresso das issues nele contidas.
 Um exemplo de uso de milestone na própria 4Soft é a definição de entrega de versões do projeto para avaliação do cliente. Vinculam-se as issues referentes as funcionalidades esperadas pelo cliente naquela data e temos noção do que deve ser feito até lá!
@@ -52,13 +55,16 @@ Apesar de altamente intuitivo, o issue tracker do GitHub ainda é passível de m
 Visando uma melhor organização visual das issues presentes nos nossos projetos, usamos a ferramenta waffle.io! A explicação de como implantar o mesmo eu um repositório encontra-se na sua página inicial.
 
 **O que ele tem demais?**
+
 Colunas! Na época em que este guia foi escrito, o issue tracker apenas listava todas as issues do repositório, sendo possível uma filtragem apenas por milestones e labels. O Waffle permite que as issues de determinado repositório sejam expostas na forma de colunas que na maioria dos casos (como na 4Soft) são usadas para uma visualização rápida de que issues ainda estão no backlog (devem ser feitas, mas ainda não foram bem planejadas ou dependem de tarefas não concluídas), ready (prontas, ou seja, já se tem tudo necessário para que sejam implementadas e já foram bem planejadas), in-progress (alguém está trabalhando para resolve-la) ou done (feitas e fechadas)!
 Além disso, colunas podem ser criadas baseadas em labels, fazendo com que seu uso se torne bem flexível.
 
 **E como fica o GitHub nessa história?**
+
 Na dele! Tudo feito via Waffle se reflete no issue tracker do GitHub e vice e versa!
 
 **Mas então dá pra usar o Waffle sozinho e deixar o GitHub de lado?**
+
 Não no momento! Ele não suporta a visualização de comentários presentes nas issues! Esses comentários são em certos importantes para se definir os rumos de alguma feature ou sugestões de como resolver algum bug. Além disso, ele não possui nenhum indicativo referente aos milestones cadastrados!
 
 # Considerações finais
