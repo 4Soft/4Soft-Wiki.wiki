@@ -27,7 +27,7 @@ Onde #16 é uma issue cadastrada naquele repositório.
 Issues possuem dois estados: aberta e fechada! Uma issue "aberta" é aquela que ainda está em andamento ou não foi resolvida. Uma issue fechada significa que a atividade que ela descreve já foi realizada! Pode ser uma tarefa feita ou o conserto de um bug. Existem duas formas de fecha um commit: indo na página dela no repositório e clicando em "Close" ou via uma mensagem de commit!
 Por exemplo, suponha que exista uma issue de número #10 e que informa que uma determinada classe de Student deve ser criada. O usuário que ficar responsável por ela, após implementá-la e testá-la, pode fazer o seguinte commit:
 
-`git commit -m "Implementing and testing Student class. Closes #10`
+`git commit -m "Implementing and testing Student class. Closes #10"`
 
 As palavras chave:
 * close
