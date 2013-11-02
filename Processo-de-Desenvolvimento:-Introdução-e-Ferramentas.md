@@ -39,6 +39,7 @@ As palavras chave:
 * resolve
 * resolves
 * resolved
+
 ao lado de números de issue fecham as mesmas quando pushadas para o repositório.
 Por fim, issues podem ser vinculadas a milestones para organização de prazos!
 
