@@ -65,7 +65,7 @@ Na dele! Tudo feito via Waffle se reflete no issue tracker do GitHub e vice e ve
 
 **Mas então dá pra usar o Waffle sozinho e deixar o GitHub de lado?**
 
-Não no momento! Ele não suporta a visualização de comentários presentes nas issues! Esses comentários são em certos importantes para se definir os rumos de alguma feature ou sugestões de como resolver algum bug. Além disso, ele não possui nenhum indicativo referente aos milestones cadastrados.
+Não no momento! Ele não suporta a visualização de comentários presentes nas issues! Esses comentários são em certas situações importantes para se definir os rumos de alguma feature ou sugestões de como resolver algum bug. Além disso, ele não possui nenhum indicativo referente aos milestones cadastrados.
 
 # Considerações finais
 
