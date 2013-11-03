@@ -19,7 +19,7 @@ No momento, estamos ainda em construção, mas já contamos com os seguintes gui
 E em breve:
 
 * Descrevendo Features
-* Práticas de Programação
+* Práticas de Programação (fluxo de trabalho, testes, refatoração e etc)
 * Como testar
 
 Aceitamos críticas e sugestões!
