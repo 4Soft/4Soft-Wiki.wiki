@@ -10,7 +10,7 @@ Primeiramente, ruby. Por que ruby? Porque ruby é fácil, elegante, e simplifica
 
 ## Rails
 
-O framework web utilizado na 4Soft. Segue o padrão MVC, que se adapta muito bem à internet. Escrito em ruby, fornece toda a estrutura básica para se desenvolver um servidor web de forma bem rápida. Possui um gerenciador de pacotes (ou gems) que é muito simples de se usar. Open-source, seu repositório, aqui mesmo no github  [https://github.com/rails/rails](https://github.com/rails/rails), é um dos mais populares da plataforma. Além disso, possui um ORM muito simples de ser usado. Outra ferramenta muito poderosa do rails são os generators, que podem gerar toda a estrutura pronta pra determinados casos de uso (CRUDS especialmente). Detalhes em artigos futuros.
+O framework web utilizado na 4Soft. Segue o padrão MVC, que se adapta muito bem à internet. Escrito em ruby, fornece toda a estrutura básica para se desenvolver um servidor web de forma bem rápida. Possui um gerenciador de pacotes (ou gems) que é muito simples de se usar. Open-source, seu repositório, aqui mesmo no github  [https://github.com/rails/rails](https://github.com/rails/rails), é um dos mais populares da plataforma. Além disso, possui um ORM muito simples de ser usado. Outra ferramenta muito poderosa do rails são os generators, que podem gerar toda a estrutura pronta pra determinados casos de uso (CRUDs especialmente). Detalhes em artigos futuros.
 
 ## Git
 
@@ -24,6 +24,4 @@ Banco de dados relacional muito maduro já, ou seja, possui várias funções, m
 
 Nossa plataforma de hospedagem de releases, como já dito acima. É hospedada na nuvem, e serve muito bem para exibir versões de sistemas para nossos clientes. Aceita deploy via git, o que facilita muito o trabalho do desenvolvedor, pois o deploy é só uma questão de push pra outro repositório (o do heroku). Além de tudo, é grátis.
 
-# Conclusão
 
-Esta é uma visão geral das tecnologias usadas na 4Soft. Se você não entendeu algum dos termos utilizados, não se preocupe, cada tecnologia será explicada em detalhes nos outros artigos.
