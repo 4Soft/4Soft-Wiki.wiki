@@ -21,3 +21,5 @@ E em breve:
 * Descrevendo Features
 * Práticas de Programação
 * Como testar
+
+Aceitamos críticas e sugestões!
