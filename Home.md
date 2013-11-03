@@ -20,3 +20,4 @@ E em breve:
 
 * Descrevendo Features
 * Práticas de Programação
+* Como testar
