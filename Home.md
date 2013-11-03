@@ -1,6 +1,6 @@
 ![Logo 4Soft](http://i.imgur.com/HamF3QF.png)
 
-Bem vindo à 4Soft-Wiki!
+### Bem vindo à 4Soft-Wiki!
 
 Aqui estarão organizadas todos os guias e manuais elaborados por membros da 4Soft - Empresa Júnior de Engenharia de Software e Tecnologia da Informação da Universidade Federal do Rio Grande do Norte.
 
@@ -14,7 +14,7 @@ No momento, estamos ainda em construção, mas já contamos com os seguintes gui
 
 ### Tecnologias Utilizadas:
 
-1.[Introdução - Ruby, Rails e um pouco mais](https://github.com/4Soft/4Soft-Wiki/wiki/Tecnologias:-Introdu%C3%A7%C3%A3o---Ruby,-Rails-e-um-pouco-mais) - Artigo introdutório sobre as principais tecnologias utlizadas na empresa. Cada uma ganhará um artigo dedicado ao mesmo em breve.
+1. [Introdução - Ruby, Rails e um pouco mais](https://github.com/4Soft/4Soft-Wiki/wiki/Tecnologias:-Introdu%C3%A7%C3%A3o---Ruby,-Rails-e-um-pouco-mais) - Artigo introdutório sobre as principais tecnologias utlizadas na empresa. Cada uma ganhará um artigo dedicado ao mesmo em breve.
 
 E em breve:
 
