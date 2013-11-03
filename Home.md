@@ -5,8 +5,7 @@ Aqui estarão organizadas todos os guias e manuais elaborados por membros da 4So
 No momento, estamos ainda em construção, mas já contamos com os seguintes guias:
 
 1. [Processo de Desenvolvimento: Introdução e Ferramentas](https://github.com/4Soft/4Soft-Wiki/wiki/Processo-de-Desenvolvimento:-Introdu%C3%A7%C3%A3o-e-Ferramentas) - Um guia básico das ferramentas utilizadas pela 4Soft para auxiliar o nosso processo de desenvolvimento.
-
+2. [ Processo de Desenvolvimento: Fazendo bom uso das Ferramentas](https://github.com/4Soft/4Soft-Wiki/wiki/Processo-de-Desenvolvimento:-Fazendo-bom-uso-das-Ferramentas)
 E em breve:
 
-2. Processo de Desenvolvimento: Como proceder 
 3. Descrevendo Features
