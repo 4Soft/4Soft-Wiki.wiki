@@ -49,6 +49,7 @@ Os membros da equipe decidem entre si quem será responsável por cada issue. É
 ## 6. Programar
 
 A partir desta etapa assume-se que todos os desenvolvedores já sabem o que deve ser feito naquela iteração. A próxima etapa é botar as mãos na massa. 
+
 **Implementar a solução não é o suficiente: ela deve estar devidamente testada de acordo com o nosso guia de testes.**
 
 Maiores detalhes sobre as práticas de programação usadas na 4Soft estão em outro artigo.
