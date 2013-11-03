@@ -1,3 +1,5 @@
+![Logo 4Soft](http://i.imgur.com/HamF3QF.png)
+
 Bem vindo à 4Soft-Wiki!
 
 Aqui estarão organizadas todos os guias e manuais elaborados por membros da 4Soft - Empresa Júnior de Engenharia de Software e Tecnologia da Informação da Universidade Federal do Rio Grande do Norte.
