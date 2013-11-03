@@ -26,9 +26,11 @@ Nessa etapa, devem ocorrer e se solucionar os seguintes questionamentos:
 
 > As mudanças sugeridas no ciclo anterior já foram acatadas?
 
-## 2. Criação de um Milestone referente ao fim daquela iteração
+## 2. Definição da data de entrega da nova versão (fim da iteração)
 
-É criado um milestone ao qual todas as issues referentes a requisitos daquela iteração sejam endereçadas.
+Deve-se ter noção de que até esta data todos os requisitos selecionados para esta iteração devem ser feitos.
+
+Isso é feito criando um milestone ao qual todas as issues referentes a requisitos daquela iteração sejam endereçadas.
 
 ## 3. Pontuação dos Requisitos
 
@@ -42,9 +44,7 @@ Esta etapa pode ser realizada simultaneamente com as primeiras.
 
 ## 5. Atribuição de tarefas
 
-Os membros da equipe decidem entre si quem será responsável por cada issue. É interessante que a soma das pontuações das issues vinculadas a cada desenvolvedor seja aproximadamente a mesma. Cada um será responsável por fechar suas issues até o fim do milestone (iteração) corrente.
-
-**Lembrete: os usuários devem ser vinculados às suas issues para melhor visualização do fluxo de trabalho como um todo.**
+Os membros da equipe decidem entre si quem será responsável por cada tarefa. Vincula-se cada tarefa (na forma de issue) a um desenvolvedor. É interessante que a soma das pontuações das tarefas vinculadas a cada desenvolvedor seja aproximadamente a mesma. Cada um será responsável por terminar suas tarefas (ou seja, fechar suas issues) até o fim do milestone (iteração) corrente.
 
 ## 6. Programar
 
@@ -60,7 +60,11 @@ Dadas que as issues foram resolvidas, avalia-se se o resultado foi o esperado. E
 
 ## 8. Apresentação dos resultados para o cliente. 
 
-A nova versão do software é apresentada ao cliente. Deve-se anotar todo o feedback passado pelo mesmo e seu registro no issue tracker deve ocorrer o mais rápido possível, mesmo que superficialmente. As interações da empresa com o cliente são um assunto para outro artigo.
+A nova versão do software é apresentada ao cliente. Deve-se anotar todo o feedback passado pelo mesmo o mais rápido possível. 
+
+Atualmente é feito e seu registro no issue tracker, mesmo que superficialmente. 
+
+As interações da empresa com o cliente são um assunto para outro artigo.
 
 # Conclusão
 
