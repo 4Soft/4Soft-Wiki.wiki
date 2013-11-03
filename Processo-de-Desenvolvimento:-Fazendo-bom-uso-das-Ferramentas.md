@@ -24,7 +24,7 @@ Labels são um ótimo indicativo visual sobre do que se trata a issue, muitas ve
 * **bug**: usada para reportar erros de **qualquer tipo**, não necessariamente algo que esteja fazendo o sistema "crashear". Vem por padrão no issue tracker do GitHub.
 * **documentation**: aplicada em issues que documentam o projeto de alguma forma. Seja uma informação de regra de negócio recém obtida, até, principalmente, especificação de entidades e seus atributos (como realizar essa parte da documentação será abordada posteriormente nesse mesmo artigo). Não vem por padrão no issue tracker do GitHub.
 * **front-end**: Atividades relacionadas geralmente às views da aplicação ou até mesmo elaboração de mockups ou definição de layouts. Não vem por padrão no issue tracker do GitHub.
-* **test**: aplicada em issues relacionadas a testes automatizados de qualquer tipo (seja de elaboração ou reportagem necessidade dos mesmos). Não vem por padrão no issue tracker do GitHub.
+* **test**: aplicada em issues relacionadas a testes automatizados de qualquer tipo (seja de elaboração ou reportagem da necessidade dos mesmos). Não vem por padrão no issue tracker do GitHub.
 * **duplicate**: usada para informar que uma issue foi escrita duas vezes. Nesse caso, usa-se esta label em uma das duas e fecha-se a mesma. Vem por padrão no issue tracker do GitHub.
 * **low priority** e **high priority**: reportam issues que podem ser feitas mais posteriormente (low priority) ou imediatamente (high priority). Não vem por padrão no issue tracker do GitHub.
 
