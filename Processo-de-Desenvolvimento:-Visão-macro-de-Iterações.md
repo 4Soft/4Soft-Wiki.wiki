@@ -20,11 +20,11 @@ Baseado no processo de SCRUM, nós, da 4Soft, adotamos um processo em iteraçõe
 ## 1. Levantamento de Requisitos (Features)
 
 Nessa etapa, devem ocorrer e se solucionar os seguintes questionamentos:
-> Que funcionalidades vão ser apresentadas para o cliente na próxima reunião? 
+* Que funcionalidades vão ser apresentadas para o cliente na próxima reunião? 
 
-> O que isso tem de novo em relação ao que já foi apresentado? 
+* O que isso tem de novo em relação ao que já foi apresentado? 
 
-> As mudanças sugeridas no ciclo anterior já foram acatadas?
+* As mudanças sugeridas no ciclo anterior já foram acatadas?
 
 ## 2. Definição da data de entrega da nova versão (fim da iteração)
 
