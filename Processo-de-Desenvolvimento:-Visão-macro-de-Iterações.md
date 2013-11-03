@@ -62,7 +62,7 @@ Dadas que as issues foram resolvidas, avalia-se se o resultado foi o esperado. E
 
 A nova versão do software é apresentada ao cliente. Deve-se anotar todo o feedback passado pelo mesmo o mais rápido possível. 
 
-Atualmente é feito e seu registro no issue tracker, mesmo que superficialmente. 
+Seu registro é feito no issue tracker, mesmo que superficialmente. 
 
 As interações da empresa com o cliente são um assunto para outro artigo.
 
