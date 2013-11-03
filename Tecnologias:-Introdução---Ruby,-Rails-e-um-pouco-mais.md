@@ -24,4 +24,6 @@ Banco de dados relacional muito maduro já, ou seja, possui várias funções, m
 
 Nossa plataforma de hospedagem de releases, como já dito acima. É hospedada na nuvem, e serve muito bem para exibir versões de sistemas para nossos clientes. Aceita deploy via git, o que facilita muito o trabalho do desenvolvedor, pois o deploy é só uma questão de push pra outro repositório (o do heroku). Além de tudo, é grátis.
 
+# Conclusão
 
+Esta é uma visão geral das tecnologias usadas na 4Soft. Se você não entendeu algum dos termos utilizados, não se preocupe, cada tecnologia será explicada em detalhes nos outros artigos.
