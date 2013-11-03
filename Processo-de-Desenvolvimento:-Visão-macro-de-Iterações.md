@@ -1,6 +1,6 @@
 # Introdução
 
-Este artigo tem por objetivo estudar e especificar brevemente o Processo de Desenvolvimento adotado pela empresa.
+Este artigo tem por objetivo estudar e especificar brevemente como ocorrem os ciclos de iteração do processo de desenvolvimento adotado pela empresa.
 
 ##  O contato com o problema
 
@@ -9,13 +9,13 @@ Todas as aplicações desenvolvidas pela empresa visam solucionar algum tipo de 
 **(um leve parêntese sobre um assunto que será melhor discutido futuramente em outro artigo)**
 #### As primeiras features
 
-A obtenção das primeiras features do sistema nunca é precisa. O cliente ainda não sabe bem o que quer e nem o desenvolvedor possui domínio suficiente da situação para tal. Porém, é possível ter noção de um escopo de projeto e, com um pouco de intuição, percepção do que é mais e menos relevante para o cliente. A escolha das features para as primeiras iterações (detalhes em um tópico por vir) devem conter funcionalidades que sejam uma base do que há por vir (do ponto de vista de implementação) ao mesmo tempo que mostrem ao cliente algo de novo em relação a situação o qual está habituado. Em cada feature, deve-se focar em profundidade (ou seja, implementá-la como se já fosse para uma versão final).
+A obtenção das primeiras features do sistema nunca é precisa. O cliente ainda não sabe bem o que quer e nem o desenvolvedor possui domínio suficiente da situação para tal. Porém, é possível ter noção de um escopo de projeto e, com um pouco de intuição, percepção do que é mais e menos relevante para o cliente. A escolha das features para as primeiras iterações (detalhes em um tópico por vir) devem conter funcionalidades que sejam uma base do que há por vir (do ponto de vista de implementação) ao mesmo tempo que mostrem ao cliente algo de novo em relação a situação o qual está habituado. Em cada feature, deve-se focar em profundidade (ou seja, implementá-la como se já fosse para uma versão final) e se adquirir cada vez mais domínio do problema.
 
 **(fim do leve parêntese)**
 
 # Iterações
 
-Baseado no processo de SCRUM, nós, da 4Soft, adotamos um processo em iterações. Uma iteração dura no máximo três semanas e é ciclo completo de desenvolvimento onde, por padrão, ocorrem as seguintes etapas, nessa ordem:
+Baseado no processo de SCRUM, nós, da 4Soft, adotamos um processo em iterações. Uma iteração dura no máximo três semanas (terminando sempre com uma avaliação do cliente sobre o que foi desenvolvido até então) e é ciclo completo de desenvolvimento onde, por padrão, ocorrem as seguintes etapas, nessa ordem:
 
 ## 1. Levantamento de Requisitos (Features)
 
