@@ -6,7 +6,7 @@ Nesse artigo será dado um _overview_ das tecnologias usadas na 4Soft, o porquê
 
 ## Ruby
 
-Primeiramente, ruby. Por que ruby? Porque ruby é fácil, elegante, e simplifica a criação de software, aumentando a produtividade. É a a tecnologia principal usada pela 4Soft. Ruby possui uma curva de aprendizado que pode ser um pouco grande para programadores que vieram de linguagens mais restritas como C++ ou Java, mas que quando dominada, pode facilitar muito no desenvolvimento. Conceitos específicos da linguagem serão detalhados em artigos futuros.
+Primeiramente, ruby. Por que ruby? Porque ruby é fácil, elegante, e simplifica a criação de software, aumentando a produtividade. É a tecnologia principal usada pela 4Soft. Ruby possui uma curva de aprendizado que pode ser um pouco grande para programadores que vieram de linguagens mais restritas como C++ ou Java, mas que quando dominada, pode facilitar muito no desenvolvimento. Conceitos específicos da linguagem serão detalhados em artigos futuros.
 
 ## Rails
 
