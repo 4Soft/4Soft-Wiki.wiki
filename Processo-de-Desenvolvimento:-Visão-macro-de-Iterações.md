@@ -64,6 +64,8 @@ A nova versão do software é apresentada ao cliente. Deve-se anotar todo o feed
 
 Seu registro é feito no issue tracker, mesmo que superficialmente. 
 
+Cada registro é refinado no começo da iteração seguinte.
+
 As interações da empresa com o cliente são um assunto para outro artigo.
 
 # Conclusão
