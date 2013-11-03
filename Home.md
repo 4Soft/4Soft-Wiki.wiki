@@ -6,6 +6,7 @@ No momento, estamos ainda em construção, mas já contamos com os seguintes gui
 
 1. [Processo de Desenvolvimento: Introdução e Ferramentas](https://github.com/4Soft/4Soft-Wiki/wiki/Processo-de-Desenvolvimento:-Introdu%C3%A7%C3%A3o-e-Ferramentas) - Um guia básico das ferramentas utilizadas pela 4Soft para auxiliar o nosso processo de desenvolvimento.
 2. [ Processo de Desenvolvimento: Fazendo bom uso das Ferramentas](https://github.com/4Soft/4Soft-Wiki/wiki/Processo-de-Desenvolvimento:-Fazendo-bom-uso-das-Ferramentas)
+
 E em breve:
 
 3. Descrevendo Features
