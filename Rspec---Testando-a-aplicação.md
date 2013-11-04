@@ -79,7 +79,7 @@ class VectorSummer
 end
 ```
 
-Agora o nosso teste passa. Podemos deixar o código com uma linha usando as magias do ruby. Vamos *refatorar* o código. Vamos reescrevê-lo de modo que ele mantenha o seu propósito, mas ganhe em termos de legibilidade e/ou performance.
+Agora o nosso teste passa. Podemos deixar o código com uma linha usando as magias do ruby. Vamos *refatorar* o código, ou seja, reescrevê-lo de modo que ele mantenha o seu propósito, mas ganhe em termos de legibilidade e/ou performance.
 
 ```ruby
 class VectorSummer
