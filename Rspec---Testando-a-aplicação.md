@@ -91,6 +91,6 @@ end
 
 Obs.: _reduce_ é uma função executada sobre uma coleção, que recebe uma função, e reduz esta coleção a apenas um elemento, aplicando a função passada sobre os elementos da coleção.
 
-Nosso teste passa do mesmo jeito. Perceba as etapas: primeiro, escrevemos um teste que falha (se ele não falhar, provavelmente não estará testando nada). A seguir, escrevemos o mínimo de código necessário para fazer o teste passar. A seguir, aplicamos refatoração no código, rodando os testes novamente para ver se não quebramos nada. E assim vai.
+Nosso teste passa do mesmo jeito. Perceba as etapas: primeiro, escrevemos um teste que falha (se ele não falhar, provavelmente não estará testando nada). A seguir, escrevemos o mínimo de código necessário para fazer o teste passar. A seguir, aplicamos refatoração no código, rodando os testes novamente para ver se não quebramos nada. E passamos para a próxima funcionalidade.
 
 Quotes retirados de [http://www.defprogramming.com/](http://www.defprogramming.com/)
