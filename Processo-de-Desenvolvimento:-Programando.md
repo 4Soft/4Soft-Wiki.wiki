@@ -4,7 +4,7 @@
 
 Como prometido, eis um artigo detalhado a etapa de programação das iterações do desenvolvimento de uma aplicação. Se você está começando agora na 4Soft, provavelmente irá se deparar com essa etapa de forma via tarefas delegadas pelos seus "coaches". Fique tranquilo, com o passar do tempo você não precisará mais de um orientador e terá maior autonomia, seguindo as etapas descritas nesse artigo por conta própria!
 
-# Etapa 1: verifique o terreno
+# Etapa 1: verificando o terreno
 
 Rode os testes da aplicação (como rodar testes estaram em outro artigo). Verifique se tudo está ok. Se algum teste não passa, informe o responsável pela implementação do mesmo (isso fica fácil de ser consultado no issue tracker, por exemplo), pois deveria estar passando. Verifique se eventuais falhas não interferem na tarefa que você vai desempenhar e tenha noção delas. 
 Rode a aplicação e veja o que mudou em relação a última iteração. 
