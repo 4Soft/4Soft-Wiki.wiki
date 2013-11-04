@@ -63,7 +63,7 @@ describe VectorSummer, "#sum_vector" do
 end
 ```
 
-Agora o nosso teste falha, vamos deixar de zuera e implementar direito.
+Agora que o nosso teste falha, vamos deixar de zuera e implementar direito.
 
 ```ruby
 class VectorSummer
