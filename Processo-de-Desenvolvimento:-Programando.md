@@ -6,10 +6,10 @@ Como prometido, eis um artigo detalhado a etapa de programação das iterações
 
 # Etapa 1: verificando o terreno
 
-Rode os testes da aplicação (como rodar testes estaram em outro artigo). Verifique se tudo está ok. Se algum teste não passa, informe o responsável pela implementação do mesmo (isso fica fácil de ser consultado no issue tracker, por exemplo), pois deveria estar passando. Verifique se eventuais falhas não interferem na tarefa que você vai desempenhar e tenha noção delas. 
+Rode os testes da aplicação (como rodar testes estarão em outro artigo). Verifique se tudo está ok. Se algum teste não passa, informe o responsável pela implementação do mesmo (isso fica fácil de ser consultado no issue tracker, por exemplo), pois deveria estar passando. Verifique se eventuais falhas não interferem na tarefa que você vai desempenhar e tenha noção delas. 
 Rode a aplicação e veja o que mudou em relação a última iteração. 
 
-É importante se der uma boa noção de como está a aplicação antes de implementar novas funcionalidades, pois pode evitar retrabalho (talvez alguma classe auxiliar tenha sido criada para propiciar o funcionamento de outra atividade). Com o mesmo intuito também olhe os models, controllers e views e veja se não há nada de novo.
+É importante de se ter uma boa noção de como está a aplicação antes de implementar novas funcionalidades, pois pode evitar retrabalho (talvez alguma classe auxiliar tenha sido criada para propiciar o funcionamento de outra atividade). Com o mesmo intuito também olhe os models, controllers e views e veja se não há nada de novo.
 
 **Ter domínio da aplicação é primordial antes de se começar a trabalhar na mesma.**
 
