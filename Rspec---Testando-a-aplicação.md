@@ -12,9 +12,10 @@ Neste artigo vamos descrever como testamos.
 ## TDD
 
 > The Three Laws of TDD:
-> 1. You may not write production code until you have written a failing unit test.
-> 2. You may not write more of a unit test than is sufficient to fail, and not compiling is failing.
-> 3. You may not write more production code than is sufficient to pass the currently failing test.
+>   1. You may not write production code until you have written a failing unit test.
+>   2. You may not write more of a unit test than is sufficient to fail, and not compiling is failing.
+>   3. You may not write more production code than is sufficient to pass the currently failing test.
+>
 > Robert C. Martin
 
 TDD significa _Test Driven Development_, ou Desenvolvimento orientado a testes. Como o nome sugere, o sistema é baseado nos testes especificados para o mesmo. Indo direto ao ponto, suponha que seja proposto o desenvolvimento de um programa que leia um vetor de inteiros e imprima sua soma. A primeira coisa a ser feita é escrever um teste que expresse esse comportamento.
