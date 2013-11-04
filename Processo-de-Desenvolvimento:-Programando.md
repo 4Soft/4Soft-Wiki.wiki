@@ -35,7 +35,7 @@ Rode todos os testes já presentes na aplicação. Todos devem passar, tendo em 
 
 # Etapa 4: refatorando
 
-Seu código funciona, mas será que é poderia ser melhor? Verifique se não há nenhum trecho de código estranho, custoso ou gambiarrento. No começo, pergunte a opinião de membros mais experientes. Eles certamente conseguirão te indicar se uma consulta no banco de dados poderia ter sido feita de outra forma, entre outras refatorações. Lembrando: seu código pode ter mudado, mas os testes ainda devem passar!
+Seu código funciona, mas será que poderia ser melhor? Verifique se não há nenhum trecho de código estranho, custoso ou gambiarrento. No começo, pergunte a opinião de membros mais experientes. Eles certamente conseguirão te indicar se uma consulta no banco de dados poderia ter sido feita de outra forma, entre outras refatorações. Lembrando: seu código pode ter mudado, mas os testes ainda devem passar!
 
 # Etapa 6: enviando seu código para o repositório
 
