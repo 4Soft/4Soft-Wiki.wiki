@@ -2,8 +2,8 @@
 
 Se leu os artigos em ordem até aqui, já deve ter imaginado a importância de se fazer testes. Realmente, é importante. Antes de tudo, lembre-se:
 
->Testing can show the presence of errors, but not their absence.
->E. W. Dijkstra
+"Testing can show the presence of errors, but not their absence.
+E. W. Dijkstra"
 
 Neste artigo vamos descrever como testamos.
 
