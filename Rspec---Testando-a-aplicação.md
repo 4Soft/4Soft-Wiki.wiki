@@ -29,7 +29,7 @@ require 'vector_summer'
 describe VectorSummer, "#sum_vector" do
   it "returns correct sum for vector 1..7" do
     vec_sum = VectorSummer.new
-    result = vec_sum.sum_vector(1, 2, 3, 4, 5, 6, 7)
+    result = vec_sum.sum_vector([1, 2, 3, 4, 5, 6, 7])
     result.should == 28
   end
 end
@@ -57,7 +57,7 @@ describe VectorSummer, "#sum_vector" do
 
   it "returns correct sum for vector 1..8" do
     vec_sum = VectorSummer.new
-    result = vec_sum.sum_vector(1, 2, 3, 4, 5, 6, 7, 8)
+    result = vec_sum.sum_vector([1, 2, 3, 4, 5, 6, 7, 8])
     result.should == 36
   end
 end
