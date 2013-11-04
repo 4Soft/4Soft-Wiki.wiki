@@ -21,7 +21,7 @@ Neste artigo vamos descrever como testamos.
 
 TDD significa _Test Driven Development_, ou Desenvolvimento orientado a testes. Como o nome sugere, o sistema é baseado nos testes especificados para o mesmo. Indo direto ao ponto, suponha que seja proposto o desenvolvimento de um programa que leia um vetor de inteiros e imprima sua soma. A primeira coisa a ser feita é escrever um teste que expresse esse comportamento.
 
-Agora é preciso escrever uma classe de teste que exercite o programa em busca de possíveis bugs que possam ser encontrados, ou mesmo inseridos ao longo do desenvolvimento.
+É preciso escrever uma classe de teste que exercite o programa em busca de possíveis bugs que possam ser encontrados, ou mesmo inseridos ao longo do desenvolvimento.
 
 ```ruby
 require 'vector_summer'
@@ -47,7 +47,7 @@ class VectorSummer
 end
 ```
 
-Nosso teste passa! Mas não faz o que foi especificado, mas como já passamos o teste, seguimos em frente. Vamos adicionar mais um caso de teste:
+Nosso teste passa! Não faz o que foi especificado, mas como já passamos o teste, seguimos em frente. Vamos adicionar mais um caso de teste:
 
 ```ruby
 require 'vector_summer'
