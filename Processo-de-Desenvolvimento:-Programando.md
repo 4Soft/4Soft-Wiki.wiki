@@ -1,4 +1,4 @@
-**Aviso: este artigo aborda a visão de iterações apresentada no artigo [Processo de Desenvolvimento: Visão Macro de Iterações](https://github.com/4Soft/4Soft-Wiki/wiki/Processo-de-Desenvolvimento:-Vis%C3%A3o-macro-de-Itera%C3%A7%C3%B5es. )Recomenda-se a leitura prévia do mesmo!**
+**Aviso: este artigo aborda a visão de iterações apresentada no artigo [Processo de Desenvolvimento: Visão Macro de Iterações](https://github.com/4Soft/4Soft-Wiki/wiki/Processo-de-Desenvolvimento:-Vis%C3%A3o-macro-de-Itera%C3%A7%C3%B5es. ). Recomenda-se a leitura prévia do mesmo!**
 
 # Introdução
 
