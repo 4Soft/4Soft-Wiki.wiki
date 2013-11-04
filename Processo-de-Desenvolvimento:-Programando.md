@@ -33,7 +33,11 @@ Implemente o que seus testes avaliam. A cada menor mudança no código, rode tan
 
 Rode todos os testes já presentes na aplicação. Todos devem passar, tendo em vista que, se estão na versão atual do código, é por que as features que descrevem passavam. Se houver algo de errado, verifique se a origem do erro é do seu código!
 
-# Etapa 5: enviando seu código para o repositório
+# Etapa 4: refatorando
+
+Seu código funciona, mas será que é poderia ser melhor? Verifique se não há nenhum trecho de código estranho, custoso ou gambiarrento. No começo, pergunte a opinião de membros mais experientes. Eles certamente conseguirão te indicar se uma consulta no banco de dados poderia ter sido feita de outra forma, entre outras refatorações. Lembrando: seu código pode ter mudado, mas os testes ainda devem passar!
+
+# Etapa 6: enviando seu código para o repositório
 
 Pronto! O que tinha que ser feito, foi feito e testado! Agora é só enviar para o repositório seguindo as regras de commit da 4Soft.
 
