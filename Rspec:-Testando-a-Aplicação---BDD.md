@@ -20,3 +20,7 @@ end
 ```
 
 Temos um teste agora, que descreve como será o comportamento da nossa classe. A gem shoulda adiciona alguns matchers ao rspec. Matchers são os métodos usados para os testes pelo rspec. Para uma lista de matchers do shoulda, basta procurar um _cheat sheet_ na internet.
+
+Ok, agora, para fazer o teste passar, temos que ter uma classe Contact, que tenha muitos emails, muitos telefones, e um atributo nome obrigatório. Mas, e esse should have_a_valid_factory? Bem, esse teste não é bem do model, é um método mais pra saber se a factory do model está consistente. O que é uma factory?
+
+## Factories e FactoryGirl
