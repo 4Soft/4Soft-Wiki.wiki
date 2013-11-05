@@ -30,7 +30,7 @@ Factories são objetos criados pelo simples propósito de testar. Por exemplo, u
 ```ruby
 FactoryGirl.define do
   factory :contact do
-    name "Contato"
+    name "Contato Exemplo"
   end
 end
 ```
