@@ -93,4 +93,8 @@ Obs.: _reduce_ é uma função executada sobre uma coleção, que recebe uma fun
 
 Nosso teste passa do mesmo jeito. Perceba as etapas: primeiro, escrevemos um teste que falha (se ele não falhar, provavelmente não estará testando nada). A seguir, escrevemos o mínimo de código necessário para fazer o teste passar. A seguir, aplicamos refatoração no código, rodando os testes novamente para ver se não quebramos nada. E passamos para a próxima funcionalidade.
 
+## BDD
+
+BDD significa Desenvolvimento Orientado a Comportamento. Usamos em combinação com TDD no nosso processo de desenvolvimento. Vamos direto a prática no próximo tópico, pra exemplificar melhor.
+
 Quotes retirados de [http://www.defprogramming.com/](http://www.defprogramming.com/)
