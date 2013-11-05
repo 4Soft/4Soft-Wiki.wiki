@@ -35,7 +35,7 @@ FactoryGirl.define do
 end
 ```
 
-Basicamente, você define um objeto, seus atributos, e pode usá-los em seus testes. Além do mais, toda essa parte de criação fica abstraída, de forma que é possível inicializar objetos com atributos seguindo uma certa sequência, definir tipos daquele determinado objeto (por exemplo, um usuário que é admin).
+Basicamente, você define um objeto, seus atributos, e pode usá-los em seus testes. Como por exemplo, o nome do contato criado foi setado como "Contato Exemplo". Além do mais, toda essa parte de criação fica abstraída, de forma que é possível inicializar objetos com atributos seguindo uma certa sequência, definir tipos daquele determinado objeto (por exemplo, um usuário que é admin).
 
 Continuando o processo de criação do Contato, vamos criar o model que passe nesse teste.
 
