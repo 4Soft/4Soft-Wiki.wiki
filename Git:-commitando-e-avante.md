@@ -8,8 +8,8 @@ Para criar uma nova instância de repositório git é fácil, basta rodar `git i
 
 #Commits
 
-## O que é um commit?
 Todo
+#texto sobre o que é um commmit
 
 ## Adicionando arquivos ao stage
 
