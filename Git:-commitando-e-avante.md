@@ -1,17 +1,17 @@
-# Git: comitando e avante
-
-### Introdução
+# Introdução
 
 Git é a ferramenta de controle de versionamento que usamos na 4Soft. É extremamente útil e muito importante que seja de domínio de todos os integrantes. Aprender a usar o Git não é difícil, mas se você não dominar direito, vai atrapalhar o andamento dos projetos, ao invés de ajudar.
 
-### O que é um commit?
-Todo
-
-### Iniciando um novo repositório git
+#Iniciando um novo repositório git
 
 Para criar uma nova instância de repositório git é fácil, basta rodar `git init`. Este comando gera todos os arquivos necessários para você começar uma aplicação utilizando o git. Estes arquivos ficam no diretório oculto .git.
 
-### Adicionando arquivos ao stage
+#Commits
+
+## O que é um commit?
+Todo
+
+## Adicionando arquivos ao stage
 
 Anter de fazermos um commit em um ou mais arquivo, nós precisamos adiciona-los a etapa de Stage. Nesta etapa ficam todos os arquivos que pretendemos comitar. Para adicionar arquivos ao stage, basta usarmos o comando:
 
@@ -35,5 +35,4 @@ Existe também uma maneira interativa de se adicionar arquivos ao stage:
 
 Esta opção exibe uma interface na qual podemos adicionar, atualizar, remover e verificar arquivos para adiciona-los ao stage de forma interativa.
 
-### COMITANDO O STAGE
-
+## COMITANDO O STAGE
