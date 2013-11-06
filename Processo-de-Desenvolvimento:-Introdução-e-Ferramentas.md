@@ -52,7 +52,7 @@ Um exemplo de uso de milestone na própria 4Soft é a definição de entrega de 
 Apesar de altamente intuitivo, o issue tracker do GitHub ainda é passível de melhorias. Uma boa parte dessas vem da ferramenta descrita a seguir: Waffle.io.
 
 ###[Waffle.io](https://waffle.io/)
-Visando uma melhor organização visual das issues presentes nos nossos projetos, usamos a ferramenta waffle.io! A explicação de como implantar o mesmo eu um repositório encontra-se na sua página inicial.
+Visando uma melhor organização visual das issues presentes nos nossos projetos, usamos a ferramenta waffle.io! A explicação de como implantar o mesmo em um repositório encontra-se na sua página inicial.
 
 **O que ele tem de mais?**
 
