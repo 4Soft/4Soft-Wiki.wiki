@@ -17,6 +17,12 @@ No momento, estamos ainda em construção, mas já contamos com os seguintes gui
 
 1. [Introdução - Ruby, Rails e um pouco mais](https://github.com/4Soft/4Soft-Wiki/wiki/Tecnologias:-Introdu%C3%A7%C3%A3o---Ruby,-Rails-e-um-pouco-mais) - Artigo introdutório sobre as principais tecnologias utlizadas na empresa. Cada uma ganhará um artigo dedicado ao mesmo em breve.
 
+### Testando a Aplicação
+
+1. [Introdução e TDD](https://github.com/4Soft/4Soft-Wiki/wiki/%5BRspec%5D-Testando-a-Aplica%C3%A7%C3%A3o:-Introdu%C3%A7%C3%A3o-e-TDD) - Conceitos básicos e Test Driven Development.
+2. [BDD](https://github.com/4Soft/4Soft-Wiki/wiki/%5BRspec%5D-Testando-a-Aplica%C3%A7%C3%A3o:-BDD) - Behaviour Driven Development.
+
+
 E em breve:
 
 * Descrevendo Features
