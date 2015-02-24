@@ -8,6 +8,8 @@
 
 - Remover os comentários dos arquivos gerados (_rubygems, routes, decorators_)
 
+- Ao abrir um PR que trate de alguma consideração significativa em views, convém anexar screenshots da tela, para que os demais possam entender o que foi feito.
+
 Links que podem vir a ser úteis:
 
 https://github.com/thoughtbot/guides
