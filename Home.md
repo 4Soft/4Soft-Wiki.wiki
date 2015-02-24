@@ -9,6 +9,7 @@ No momento, estamos ainda em construção, mas já contamos com os seguintes gui
 1. [Introdução e Ferramentas](https://github.com/4Soft/4Soft-Wiki/wiki/Processo-de-Desenvolvimento:-Introdu%C3%A7%C3%A3o-e-Ferramentas) - Um guia básico das ferramentas utilizadas pela 4Soft para auxiliar o nosso processo de desenvolvimento.
 2. [Fazendo bom uso das Ferramentas](https://github.com/4Soft/4Soft-Wiki/wiki/Processo-de-Desenvolvimento:-Fazendo-bom-uso-das-Ferramentas) - Como usar as ferramentas descritas no primeiro texto no escopo do nosso processo de desenvolvimento.
 3. [Visão macro de Iterações](https://github.com/4Soft/4Soft-Wiki/wiki/Processo-de-Desenvolvimento:-Vis%C3%A3o-macro-de-Itera%C3%A7%C3%B5es) - Orientações de como se dão os ciclos de desenvolvimento de nossas aplicações.
+4. [TO DO] Labels - by IGOR
 4. [Programando](https://github.com/4Soft/4Soft-Wiki/wiki/Processo-de-Desenvolvimento:-Programando) - Como ocorre a etapa de implementação dentro de uma iteração.
 
 ### Tecnologias Utilizadas:
