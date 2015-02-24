@@ -51,22 +51,6 @@ Um exemplo de uso de milestone na própria 4Soft é a definição de entrega de 
 
 Apesar de altamente intuitivo, o issue tracker do GitHub ainda é passível de melhorias. Uma boa parte dessas vem da ferramenta descrita a seguir: Waffle.io.
 
-###[Waffle.io](https://waffle.io/)
-Visando uma melhor organização visual das issues presentes nos nossos projetos, usamos a ferramenta waffle.io! A explicação de como implantar o mesmo em um repositório encontra-se na sua página inicial.
-
-**O que ele tem de mais?**
-
-Colunas! Na época em que este guia foi escrito, o issue tracker apenas listava todas as issues do repositório, sendo possível uma filtragem apenas por milestones e labels. O Waffle permite que as issues de determinado repositório sejam expostas na forma de colunas que na maioria dos casos (como na 4Soft) são usadas para uma visualização rápida de que issues ainda estão no backlog (devem ser feitas, mas ainda não foram bem planejadas ou dependem de tarefas não concluídas), ready (prontas, ou seja, já se tem tudo necessário para que sejam implementadas e já foram bem planejadas), in-progress (alguém está trabalhando para resolve-la) ou done (feitas e fechadas).
-Além disso, colunas podem ser criadas baseadas em labels, fazendo com que seu uso se torne bem flexível.
-
-**E como fica o GitHub nessa história?**
-
-Na dele! Tudo feito via Waffle se reflete no issue tracker do GitHub e vice e versa!
-
-**Mas então dá pra usar o Waffle sozinho e deixar o GitHub de lado?**
-
-Não no momento! Ele não suporta a visualização de comentários presentes nas issues! Esses comentários são em certas situações importantes para se definir os rumos de alguma feature ou sugestões de como resolver algum bug. Além disso, ele não possui nenhum indicativo referente aos milestones cadastrados.
-
 # Considerações finais
 
 Ferramentas sozinhas não fazem um projeto sair da cabeça de nenhum desenvolvedor. Resta aprender como usá-las de forma extrair o máximo do seu potencial, bem como de educação durante o desenvolvimento de suas atividades do dia-a-dia de desenvolvedor.
